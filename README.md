@@ -1,6 +1,6 @@
 # Cheat Menu
 
-An in-game cheat menu for **Ratchet & Clank 1** on RAC-RS, built as an OmniLoader script mod.
+An in-game cheat menu for **Ratchet & Clank 1** on RAC-RS (https://github.com/AsobiCodes/rac-rs), built as an OmniLoader script mod.
 
 <img width="509" height="381" alt="preview" src="https://github.com/user-attachments/assets/f5fd0117-10a7-40ff-9119-df97bfbaf2e7" />
 
