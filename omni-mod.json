@@ -1,0 +1,25 @@
+{
+  "format": 2,
+  "id": "cheat-menu",
+  "name": "Cheat Menu",
+  "version": "1.2.3",
+  "author": "ak1tsukik",
+  "description": "An in-game cheat menu for Ratchet & Clank 1: save and load a position on each planet, fly, change running speed, block damage, and fire weapons without using ammo. Open it with R1 + Select during gameplay.",
+  "license": "MIT",
+  "type": "script",
+  "api": "1.1",
+  "scripts": [
+    "main.luau"
+  ],
+  "games": {
+    "rac1": [
+      "pal"
+    ]
+  },
+  "hooks": [],
+  "optional_hooks": [
+    "rac1.player.set_planar_velocity",
+    "rac1.player.take_damage",
+    "rac1.weapon.take_ammo"
+  ]
+}
