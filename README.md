@@ -2,7 +2,7 @@
 
 An in-game cheat menu for **Ratchet & Clank 1** on RAC-RS, built as an OmniLoader script mod.
 
-<img width="1018" height="762" alt="preview" src="https://github.com/user-attachments/assets/6a3ee435-d19e-4806-8b4f-9fafdf06b8df" />
+<img width="509" height="381" alt="preview" src="https://github.com/user-attachments/assets/f5fd0117-10a7-40ff-9119-df97bfbaf2e7" />
 
 ## Controls
 
